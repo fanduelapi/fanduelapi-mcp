@@ -1,5 +1,7 @@
 # FanDuel MCP server: fanduelapi-mcp
 
+[![fanduelapi/fanduelapi-mcp MCP server](https://glama.ai/mcp/servers/fanduelapi/fanduelapi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/fanduelapi/fanduelapi-mcp)
+
 A FanDuel MCP server for Claude, Cursor, Codex and any MCP client. Ask an AI agent for FanDuel player props, line moves, +EV or arbitrage; it answers from live FanDuel Sportsbook data through fanduelapi.com.
 
 [Website](https://fanduelapi.com/?utm_source=github&utm_medium=readme&utm_campaign=fanduelapi-mcp) | [Docs](https://fanduelapi.com/docs?utm_source=github&utm_medium=readme&utm_campaign=fanduelapi-mcp) | [Free API key](https://fanduelapi.com/sign-up?utm_source=github&utm_medium=readme&utm_campaign=fanduelapi-mcp) | [Pricing](https://fanduelapi.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=fanduelapi-mcp) | [All SDKs](https://fanduelapi.com/sdks?utm_source=github&utm_medium=readme&utm_campaign=fanduelapi-mcp)
